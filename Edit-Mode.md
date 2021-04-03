@@ -6,18 +6,18 @@ In Edit mode you will be presented with the following additional buttons
 
 The buttons are (from left to right):  
 
- 1. [Edit Current Tab Settings](http://)  
- 2. [Clone Current Tab](http://)  
- 3. [Add A New Tab](http://)  
- 4. [Delete Current Tab](http://)  (Only available if all Buttons are removed from tab)
- 5. [Add a new Button to the Current Tab](http://)  
- 6. [Save Changes and close Edit Mode](http://)  
- 7. [Undo Changes and close Edit Mode](http://)  
+ 1. [Edit Current Tab Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Tabs)  
+ 2. Clone Current Tab - Make a new copy of the currently selected tab.  
+ 3. [Add A New Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Tabs)  
+ 4. Delete Current Tab -  (Only available if all Buttons are removed from tab)
+ 5. [Add a new Button to the Current Tab](http://https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
+ 6. Save Changes and close Edit Mode
+ 7. Undo Changes and close Edit Mode 
  
  When in edit mode each button on the current tab will change to look like the image below:  
  ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtnEditBtns.png)
   
 These will: 
-1. [Edit Button](http://)  
-2. [Delete Button](http://)  
-3. [Clone Button](http://)  
+1. [Edit Button](http://https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
+2. Delete Button - Deletes Button
+3. Clone Button -  Makes a new copy of the current button, in the next free button slot.

@@ -11,7 +11,7 @@ Access to the main plugin settings is via the plugin settings bar in the bottom 
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_SettingsBtns.png)
 
 The three buttons are as follows (left to right):
-1. [Backup & Restore Settings](http://)   
+1. [Backup & Restore Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)   
 2. [Event Settings](http://) (Optional - only shown if Events are enabled)  
 3. [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)   
 

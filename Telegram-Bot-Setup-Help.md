@@ -11,7 +11,7 @@
  8. Send a couple of random messages to the group to make it "active"
  9. Open a browser window and navigate to [Hoppscotch](https://hoppscotch.io/).
  10. In the URL field enter  `https://api.telegram.org/bot<token>/getUpdates` replacing `<token>` with the api token from step 5, and click send. Keep sending until you get a response like the below (it can take a few tries with a brand new group and bot, this is why we send a couple of test msgs in step 8).   
-# ## ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/Telegram%20NewBot2.png)
+![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/Telegram%20NewBot2.png)
  11. Copy the `chat Id` (starts with `-` eg `-99999`) and keep it safe for now, you will need it later.  
  12. You now have everything you need to enable Telegram Event alerts from BtnCmd.
  13. When adding a new event in BtnCmd, select Telegram as the type and enter the API token and chat ID, and you will be up and running.

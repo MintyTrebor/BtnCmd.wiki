@@ -9,8 +9,8 @@ In BtnCmd you can create Tabs, with custom buttons in a grid layout of 1 to 4 co
 Each button can be configured to trigger one of four types of actions:  
 * Send a gcode command to the Duet Board  
 * Run a Macro  
-* Send a simple HTTP get command
-* Send a MQTT Message
+* Send a simple HTTP get command - useful for controlling IOT devices or sending simple rest api requests
+* Send a MQTT Message - useful for interfacing with Home Automation solutions, and IOT devices
 
 BtnCmd also offers the ability to monitor the status of the Duet Board and trigger an event when the status matches the event parameters. An event can perform the following actions:  
 * Send a Telegram Message (via a telegram bot) useful to get alerted to a status change via your smartphone.

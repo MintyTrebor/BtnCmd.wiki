@@ -17,7 +17,7 @@ The three buttons are as follows (left to right):
 
 ### Edit Mode
 
-Edit mode is where you configure the buttons and tabs. It can be enabled by clicking the edit mode button  
+Edit mode is where you configure the buttons and tabs and enable/disable webcam. It can be enabled by clicking the edit mode button  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtn.png)  
 
 In Edit mode you will be presented with the following additional buttons  

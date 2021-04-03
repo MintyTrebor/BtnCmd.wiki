@@ -10,7 +10,7 @@ The buttons are (from left to right):
  2. Clone Current Tab - Make a new copy of the currently selected tab.  
  3. [Add A New Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Tabs)  
  4. Delete Current Tab -  (Only available if all Buttons are removed from tab)
- 5. [Add a new Button to the Current Tab](http://https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
+ 5. [Add a new Button to the Current Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
  6. Save Changes and close Edit Mode
  7. Undo Changes and close Edit Mode 
  
@@ -18,6 +18,6 @@ The buttons are (from left to right):
  ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtnEditBtns.png)
   
 These will: 
-1. [Edit Button](http://https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
+1. [Edit Button](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
 2. Delete Button - Deletes Button
 3. Clone Button -  Makes a new copy of the current button, in the next free button slot.

@@ -1,6 +1,6 @@
 ## First - Install and configure Telegram on your phone/tablet according to the apps instructions.
 
- 1. Open Telegram
+ 1. Open Telegram (or use telegram for web on pc)
  2. Search for `BotFather` and open a chat (make sure you get the approved one - there seems to lots of Jokers who have setup "alternates").
  3. Send `/newbot`  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/Telegram%20NewBot1.png)

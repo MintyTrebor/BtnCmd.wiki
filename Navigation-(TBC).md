@@ -2,7 +2,7 @@
 
 ![BtnCmd Main Screen](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_BLTouchTab_Main.png)
   
-The image above shows the main BtnCmd screen with an example configuration.
+The image above shows the main BtnCmd screen with an example configuration. In normal use the main window is split into 2 sections. The Tabs & Buttons section, and the webcam section (optional per tab). Buttons and Tabs can be configured in Edit Mode.  
 
 ### Plugin Settings
 

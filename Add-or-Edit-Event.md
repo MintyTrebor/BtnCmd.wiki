@@ -16,7 +16,7 @@ When trigged, an event can do one of three things:
  The edit event window is detailed below:  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditEvent.png)  
 
-The required information for each event depending on the type of event you choose. The following settings are always required independent of the event type:  
+The required information for each event changes depending on the type of event you choose. The following settings are always required independent of the event type:  
 
  - **Type**: The type of event - Telegram, Http, or MQTT*
  - **Name**: Name of the Event

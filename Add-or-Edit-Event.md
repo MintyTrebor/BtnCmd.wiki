@@ -24,7 +24,7 @@ The required information for each event changes depending on the type of event y
  - **Enabled**: Enable or disable this event.  
  
  
- **Event Type Settings**
+ **Event Type Settings**  
  For Http you will be required to enter the URL to post to.  
  
  For Telegram you must enter: 

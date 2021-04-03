@@ -10,7 +10,7 @@ An event can be triggered on any one of the following status changes:
   
 When trigged, an event can do one of three things:  
  1. Post an Http get command
- 2. Send a MQTT message (if enabled in [Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings))
+ 2. Send a MQTT message*
  3. Send a Telegram Message (via a [telegram bot](https://github.com/MintyTrebor/BtnCmd/wiki/Telegram-Bot-Setup-Help))  
    
  The edit event window is detailed below:  

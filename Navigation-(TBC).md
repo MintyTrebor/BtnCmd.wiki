@@ -13,7 +13,7 @@ Access to the main plugin settings is via the plugin settings bar in the bottom 
 The three buttons are as follows (left to right):
 1. [Backup & Restore Settings](http://)   
 2. [Event Settings](http://) (Optional - only shown if Events are enabled)  
-3. [Plugin Global Settings](http://)   
+3. [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)   
 
 ### Edit Mode
 

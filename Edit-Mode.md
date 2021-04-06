@@ -1,7 +1,7 @@
-Edit mode is where you configure the buttons and tabs, and enable/disable webcam. It can be enabled by clicking the edit mode button  
+Edit mode is where configuration changes to the buttons and tabs are made. It can be enabled by clicking the edit mode button  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtn.png)  
 
-In Edit mode you will be presented with the following additional buttons  
+In Edit mode the following additional buttons are available.  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtns.png)
 
 The buttons are (from left to right):  
@@ -15,9 +15,12 @@ The buttons are (from left to right):
  7. Undo Changes and close Edit Mode 
  
  When in edit mode each button on the current tab will change to look like the image below:  
- ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtnEditBtns.png)
+ ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_ButtonEditModeSubButtons.png)
+
+The main button icon has changed to a Cog, and now when the button is clicked it will open the button's [settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) page.
   
-These will: 
-1. [Edit Button](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)  
+The small buttons below the main button are as follows (left to right): 
+1. Toggle between Auto size and Manual Size button.
 2. Delete Button - Deletes Button
-3. Clone Button -  Makes a new copy of the current button, in the next free button slot.
+3. Clone button -  Makes a new copy of the current button, in the next free button slot.
+4. Resize/Move - Click & Release to enable resize controls or Click and drag to move button within the plugin windows.

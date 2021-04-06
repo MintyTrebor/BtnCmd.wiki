@@ -25,7 +25,7 @@ The required information for each event changes depending on the type of event y
  
  
  **Event Type Settings**  
- For Http you will be required to enter the URL to post to.  
+ For Http you will be required to enter the URL to post to, plus define action as either a Get or Post request with further additional fields.  
  
  For Telegram you must enter: 
  - **Telegram MSG**: The text of the message to send  

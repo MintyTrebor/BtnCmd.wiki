@@ -25,7 +25,10 @@ The required information for each event changes depending on the type of event y
  
  
  **Event Type Settings**  
- URL: (required) the url for the request. (full url is required), further parameters will be displayed as required.  
+   
+For http you must enter:  
+- URL: (required) the url for the request. (full url is required)
+- further parameters will be displayed as required.  
 
  For Telegram you must enter: 
  - **Telegram MSG**: The text of the message to send  

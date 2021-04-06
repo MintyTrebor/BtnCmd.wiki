@@ -1,6 +1,6 @@
 ## Events
 
-Events can be accessed from the events button in the footer. This will open a window similar to the image below:  
+Events can be accessed from the events button in the top bar. This will open a window similar to the image below:  
 ![Edit Events](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditEventsMain.png)  
 From this screen you can [add a new event](https://github.com/MintyTrebor/BtnCmd/wiki/Add-or-Edit-Event), or select to edit, clone or delete an existing event using the action buttons on each row.
 

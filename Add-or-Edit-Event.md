@@ -25,8 +25,8 @@ The required information for each event changes depending on the type of event y
  
  
  **Event Type Settings**  
- For Http you will be required to enter the URL to post to, plus define action as either a Get or Post request with further additional fields.  
- 
+ URL: (required) the url for the request. (full url is required), further parameters will be displayed as required.  
+
  For Telegram you must enter: 
  - **Telegram MSG**: The text of the message to send  
  - **Chat ID**: The group chat ID where your bot is a member (normally starts with `-`)  

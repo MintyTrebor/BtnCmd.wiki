@@ -41,6 +41,6 @@ The main button icon has changed to a Cog, and now when the button is clicked it
 The small buttons below the main button are as follows (left to right): 
 1. Toggle between Auto size and Manual Size button.
 2. Delete Button - Deletes Button
-3. Clone button -  Makes a new copy of the current button, in the next free button slot.
+3. Clone button -  Makes a new copy of the current button.
 4. Resize/Move - Click & Release to enable resize controls or Click and drag to move button within the plugin windows.
   

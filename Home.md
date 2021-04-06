@@ -4,15 +4,17 @@ BtnCmd is a [Duet Web Control](https://duet3d.dozuki.com/c/DuetWebControl) plugi
 
 Please use the Wiki page index to navigate the content and learn how to install and use BtnCmd.  
 
-In BtnCmd you can create Tabs, with custom buttons in a grid layout of 1 to 4 columns. Custom buttons can be added to the tab as required, they will display in the order the buttons were added to the tab. The tab will scroll vertically when required. You may choose to display a webcam image at the side of a tab for ease of use.
+In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may also choose to display a webcam image within the tab.  
 
-Each button can be configured to trigger one of four types of actions:  
+![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_MainSplash2.png)  
+
+The custom buttons can be configured to trigger one of four types of actions:  
 * Send a gcode command to the Duet Board  
 * Run a Macro  
-* Send a simple HTTP get command - useful for controlling IOT devices or sending simple rest api requests
-* Send a MQTT Message - useful for interfacing with Home Automation solutions, and IOT devices
+* Send a simple HTTP get command
+* Send a MQTT Message
 
 BtnCmd also offers the ability to monitor the status of the Duet Board and trigger an event when the status matches the event parameters. An event can perform the following actions:  
 * Send a Telegram Message (via a telegram bot) useful to get alerted to a status change via your smartphone.
 * Send a simple HTTP get command
-* Send a MQTT Message
+* Send a MQTT Message  

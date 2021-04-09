@@ -7,7 +7,7 @@ Buttons can trigger one of 4 types of action on click.
  4. Send an MQTT message* (stateless)  
 
 The add/edit Button window is detailed below:  
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_ButtonEditModeEditMainButton.png)  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_EditButtonAddEditDialog_0.8.8.png)  
 
 Buttons have the following standard settings:  
 

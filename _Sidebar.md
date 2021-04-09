@@ -5,6 +5,7 @@
 [Edit Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Edit-Mode)
 * [Add/Edit Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Tabs)
 * [Add/Edit Button](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) 
+* [Add/Edit Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Panel)  
 
 [Events](https://github.com/MintyTrebor/BtnCmd/wiki/Events)  
 * [Add/Edit Event](https://github.com/MintyTrebor/BtnCmd/wiki/Add-or-Edit-Event)  

@@ -4,9 +4,9 @@ BtnCmd is a [Duet Web Control](https://duet3d.dozuki.com/c/DuetWebControl) plugi
 
 Please use the Wiki page index to navigate the content and learn how to install and use BtnCmd.  
 
-In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may also choose to display a webcam image within the tab.  
+In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may also choose from a selection of DWC info & webcam panels.  
 
-![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_MainSplash2.png)  
+![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_FullScreen_0.8.8.png)  
 
 The custom buttons can be configured to trigger one of four types of actions:  
 * Send a gcode command to the Duet Board  

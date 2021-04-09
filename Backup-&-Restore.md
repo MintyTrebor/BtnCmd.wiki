@@ -1,7 +1,7 @@
 ## Backup & Restore Settings  
 
 Clicking the Backup & Restore button will display the following additional buttons:  
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_BackupAndRestoreIcons.png)  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_MainBtns_BackupRestore_0.8.8.png)  
 
 Button Actions (Left to Right):  
 

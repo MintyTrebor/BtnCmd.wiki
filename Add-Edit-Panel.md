@@ -1,0 +1,21 @@
+Panels are a selection of pre-existing DWC information web panels, which can be placed in your tab layout.  
+
+Add a panel by clicking the add panel button in edit mode. This will show the below dialog:  
+![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_PanelAddEditDialog_0.8.8.png)  
+
+The Panels Include:  
+* DWC Webcam - The standard DWC webcam configured in DWC General Settings.
+* Alternative Webcam - The same panel as the standard DWC webcam except you can define all the parameters separately (selecting this option will enable new parameters).  
+* Job Info  
+* Layer Chart  
+* Collected Data  
+* Job Estimates  
+* Speed  
+* Fans  
+
+When in edit mode panels will resemble the below image:  
+![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_PanelButtons_0.8.8.png)  
+
+The overlaid buttons can used be used to move, resize, delete or edit the panel as required.
+
+

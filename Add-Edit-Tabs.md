@@ -1,5 +1,5 @@
 ## Add/Edit Tabs
-Tabs are discrete pages of buttons with 1 to 4 columns of button slots.
+Tabs are discrete pages of buttons and panels.
 
 The add/edit Tab window is detailed below:  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_EditTabDialog_0.8.8.png)  

@@ -14,8 +14,8 @@ The buttons are (from left to right):
  6. Save Changes and close Edit Mode
  7. Undo Changes and close Edit Mode 
  
- When in edit mode each button on the current tab will change to look like the image below:  
- ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_ButtonEditModeSubButtons.png)
+When in edit mode each button on the current tab will change to look like the image below:  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_ButtonEditModeSubButtons.png)
 
 The main button icon has changed to a Cog, and now when the button is clicked it will open the button's [settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) page.
   
@@ -24,3 +24,5 @@ The small buttons below the main button are as follows (left to right):
 2. Delete Button - Deletes Button
 3. Clone button -  Makes a new copy of the current button, in the next free button slot.
 4. Resize/Move - Click & Release to enable resize controls or Click and drag to move button within the plugin windows.
+Edit mode is where configuration changes to the buttons and tabs are made. It can be enabled by clicking the edit mode button  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditModeBtn.png)  

@@ -1,6 +1,6 @@
 ## BtnCmd Navigation
 
-![BtnCmd Main Screen](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_MainSplash1_0.8.8.png)
+![BtnCmd Main Screen](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_MainSplash2_0.8.8.png)
   
 The image above shows the main BtnCmd screen with an example configuration. 
 

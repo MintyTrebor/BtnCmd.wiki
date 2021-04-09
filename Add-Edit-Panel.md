@@ -16,6 +16,9 @@ The Panels Include:
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_PanelButtons_0.8.8.png)  
 
-The overlaid buttons can used be used to move, resize, delete or edit the panel as required.
+The overlaid buttons can used be used to move, resize, delete or edit the panel as required.  
+
+## Note:  
+Many of these panels have minimum and maximum dimensions which cannot be changed when resizing - these limits will become obvious when a resizing action crosses a fixed boundary.
 
 

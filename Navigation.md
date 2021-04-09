@@ -30,7 +30,7 @@ The buttons are (from left to right):
  2. Clone Current Tab - Make a new copy of the currently selected tab.  
  3. [Add A New Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Tabs)  
  4. Delete Current Tab -  (Only available if all Buttons are removed from tab)
- 5. Add a new Panel.  
+ 5. [Add a new Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Panel)  
  6. [Add a new Button to the Current Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)    
  7. Save Changes and close Edit Mode
  8. Undo Changes and close Edit Mode 

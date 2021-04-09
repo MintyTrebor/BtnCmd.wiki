@@ -14,6 +14,16 @@ The buttons are (from left to right):
  6. [Add a new Button to the Current Tab](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button)    
  7. Save Changes and close Edit Mode
  8. Undo Changes and close Edit Mode 
- 
- When in edit mode each button on the current tab has a right click pop-up menu:  
- ![right click menu](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_EditButtonRightClickMenu_0.8.8.png)
+
+
+When in edit mode each button on the current tab has a right click pop-up menu:  
+![right click menu](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_EditButtonRightClickMenu_0.8.8.png)
+
+The main button icon has changed to a Cog, and now when the button is clicked it will activate resizing of the button and allow the user to move the button around the window with click+drag.
+  
+The small buttons below the main button are as follows (left to right): 
+1. Toggle between Auto size and Manual Size button.
+2. Delete Button - Deletes Button
+3. Clone button -  Makes a new copy of the current button.
+4. [Edit Button Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) - Edit the actions and parameters of the button.
+  

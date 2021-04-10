@@ -38,9 +38,9 @@ The buttons are (from left to right):
  When in edit mode each button on the current tab has a right click pop-up menu:  
  ![right click menu](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_EditButtonRightClickMenu_0.8.8.png)
 
-The main button icon has changed to a Cog, and now when the button is clicked it will activate resizing of the button and allow the user to move the button around the window with click+drag.
+The custom button icon will change to a Cog, and now when the button is clicked it will activate resizing of the button and allow moving the button around the window with click+drag.
   
-The small buttons below the main button are as follows (left to right): 
+The right click pop-up menu buttons are as follows (left to right): 
 1. Toggle between Auto size and Manual Size button.
 2. Delete Button - Deletes Button
 3. Clone button -  Makes a new copy of the current button.

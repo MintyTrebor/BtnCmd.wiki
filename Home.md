@@ -6,7 +6,7 @@ Please use the Wiki page index to navigate the content and learn how to install 
 
 In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may also choose from a selection of DWC info & webcam panels.  
 
-![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_FullScreen_0.8.8.png)  
+![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_FullScreen_0.8.8(1080).png)  
 
 The custom buttons can be configured to trigger one of four types of actions:  
 * Send a gcode command to the Duet Board  

@@ -1,13 +1,13 @@
 ## Backup & Restore Settings  
 
 Clicking the Backup & Restore button will display the following additional buttons:  
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_MainBtns_BackupRestore_0.8.8.png)  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_Plugin_BackupRestoreButtons.png)  
 
 Button Actions (Left to Right):  
 
-**Restore Config:** Loads the `BtnCmdSettings.json` from the DWC system folder. This will override any current settings.  
+**Restore Config:** Loads the defined settings file from the DWC system folder. This will override any current settings. 
 
-**Backup Config:** Saves your current configuration to a file in the DWC system folder (`BtnCmdSettings.json`). This is useful for transferring plugin settings between different browsers, or after you have cleared your browsers cache.  
+**Backup Config:** Saves your current configuration to a file in the DWC system folder. This is useful for transferring plugin settings between different browsers, or after you have cleared your browsers cache.  
 
 **Reset Configuration:** Clears your current config and resets the configuration to default. This will remove all buttons, tabs, events, and clear any other settings back to default. Essentially this is a total reset back to factory settings.  
 

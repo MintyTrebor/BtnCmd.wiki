@@ -36,11 +36,9 @@ The buttons are (from left to right):
  8. Save Changes and close Edit Mode  
  9. Close Edit Mode without saving  
  
-When in edit mode each button on the current tab has a right click pop-up menu:  
+When in edit mode, custom button icons will change to a Cog, and now when a button is clicked it will activate the resizing frame, and allow moving the button around the window with click+drag. In addition each button has a right click context pop-up menu:  
 ![right click menu](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_BTN_RClickMenu.png)
-
-The custom button icon will change to a Cog, and now when the button is clicked it will activate resizing of the button and allow moving the button around the window with click+drag.
-  
+    
 The right click pop-up menu buttons are as follows (left to right): 
 1. Toggle between Auto size and Manual Size button.
 2. Delete Button - Deletes Button

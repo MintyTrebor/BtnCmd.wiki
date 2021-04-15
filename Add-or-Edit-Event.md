@@ -14,7 +14,7 @@ When trigged, an event can do one of three things:
  3. Send a Telegram Message (via a [telegram bot](https://github.com/MintyTrebor/BtnCmd/wiki/Telegram-Bot-Setup-Help))  
    
  The edit event window is detailed below:  
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditEvent.png)  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_Events_EventDialog.png)  
 
 The required information for each event changes depending on the type of event you choose. The following settings are always required independent of the event type:  
 

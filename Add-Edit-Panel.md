@@ -1,7 +1,7 @@
 Panels are a selection of pre-existing DWC information web panels, which can be placed in your tab layout.  
 
 Add a panel by clicking the add panel button in edit mode. This will show the below dialog:  
-![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/BtnCmd_EditMode_PanelAddEditDialog_0.8.8.png)  
+![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_SettingsDialog.png)  
 
 The Panels Include:  
 * DWC Webcam - The standard DWC webcam configured in DWC General Settings.

@@ -12,11 +12,14 @@ The Panels Include:
 * Job Estimates  
 * Speed  
 * Fans  
+* Remote Source - Embed a website from your LAN*
 
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_EditButtons.png)  
 
 The overlaid buttons can used be used to move, resize, bring to the front, delete or edit the panel as required.  
+
+*If you access DWC via http then you can only show http sources in the Remote Source panel, this is a security restriction imposed by the browser.
 
 ## Note:  
 Many of these panels have minimum and maximum dimensions which cannot be changed when resizing - these limits will become obvious when a resizing action crosses a fixed boundary.

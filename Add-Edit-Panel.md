@@ -19,7 +19,7 @@ When in edit mode panels will resemble the below image:
 
 The overlaid buttons can used be used to move, resize, bring to the front, delete or edit the panel as required.  
 
-*If you access DWC via http then you can only show http sources in the Remote Source panel, this is a security restriction imposed by the browser.
+*Only local http sources can be shown in the Remote Source panel, this is a security restriction imposed by the browser. You may have to enable 3rd party cookies for some sources to work.
 
 ## Note:  
 Many of these panels have minimum and maximum dimensions which cannot be changed when resizing - these limits will become obvious when a resizing action crosses a fixed boundary.

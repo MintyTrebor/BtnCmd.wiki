@@ -8,11 +8,12 @@ In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may
 
 ![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_MainWindow_EditMode_1.png)  
 
-The custom buttons can be configured to trigger one of four types of actions:  
+The custom buttons can be configured to trigger one of five types of actions:  
 * Send a gcode command to the Duet Board  
 * Run a Macro  
 * Send a simple HTTP get command
-* Send a MQTT Message
+* Send a MQTT Message  
+* Open a URL in a pop-up window
 
 BtnCmd also offers the ability to monitor the status of the Duet Board and trigger an event when the status matches the event parameters. An event can perform the following actions:  
 * Send a Telegram Message (via a telegram bot) useful to get alerted to a status change via your smartphone.

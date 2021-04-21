@@ -1,5 +1,5 @@
 ## Add/Edit Buttons
-Buttons can trigger one of 4 types of action on click.
+Buttons can trigger one of 5 types of action on click.
 
  1. Send a gcode command to the Duet board.
  2. Run a gcode Macro from the default macro folder

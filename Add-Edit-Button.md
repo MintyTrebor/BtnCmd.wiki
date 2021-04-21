@@ -12,7 +12,7 @@ The add/edit Button window is detailed below:
 
 Buttons have the following standard settings:  
 
- - Button Type: gcode, Macro, http, MQTT*
+ - Button Type: gcode, Macro, http, MQTT*, Window
  - Button Label: (optional) Text to display in button
  - Hover Text: (optional) text to display when cursor hovers over the button - useful for additional info about the button
  - Icon: (optional) icon to display in button

@@ -12,7 +12,8 @@ The Panels Include:
 * Job Estimates  
 * Speed  
 * Fans  
-* Remote Source - Embed a website from your LAN*
+* Remote Source - Embed a website from your LAN*  
+* [Object Model Value](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel) - Display value from the Machine Object Model
 
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_EditButtons.png)  

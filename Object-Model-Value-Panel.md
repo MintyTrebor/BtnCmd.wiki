@@ -13,6 +13,6 @@ To get the required Model Path use the built in plugin **Object Model Browser**,
 
 ![Object Model Browser](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_EditMode_Panel_ObjectModelBrowser.png)
 
-Copy this value and paste it into the Model Path setting.  
+Copy the path text and paste it into the Model Path setting.  
 
 *Note : Not all model values are available all the time.*

@@ -5,7 +5,7 @@ Add a panel by clicking the add panel button in edit mode. This will show the be
 
 The Panels Include:  
 * DWC Webcam - The standard DWC webcam configured in DWC General Settings.
-* Alternative Webcam - The same panel as the standard DWC webcam except you can define all the parameters separately (selecting this option will enable new parameters).  
+* Alternative Webcam - The same panel as the standard DWC webcam except you can define all the parameters separately.  
 * Job Info  
 * Layer Chart  
 * Collected Data  

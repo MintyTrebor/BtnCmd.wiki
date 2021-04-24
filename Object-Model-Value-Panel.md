@@ -9,10 +9,10 @@ The panel has two required parameters :
  
  ![Panel Settings](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_EditMode_Panel_MachineModel.png)
 
-To get the required Model Path use the built in plugin **Object Model Browser**, navigate the model and select the value to display. In the top right of the screen will be the json path required (highlighted in blue in the screen shot below).   
+To get the required Model Path use the built in plugin **Object Model Browser**, navigate the model and select the value to display. In the top right of the screen will be displayed **Selected Node**, which shows the json model path required (highlighted in blue in the screen shot below).   
 
 ![Object Model Browser](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_EditMode_Panel_ObjectModelBrowser.png)
 
-Copy the path text and paste it into the Model Path setting.  
+Copy the Selected Node path text and paste it into the Model Path setting.  
 
 *Note : Not all model values are available all the time.*

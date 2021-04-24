@@ -14,4 +14,6 @@ The latest version of BtnCmd is available in the [releases](https://github.com/M
  2. The release will contain specific instructions for upgrading to the BtnCmd version you download. Please review these instructions carefully. In some cases when the plugin introduces new features your existing configuration data must be reset, the release instructions will inform you when this is necessary.
 
 ### IMPORTANT
-The DWC plugin system is still in its infancy and has some quirks around installing and upgrading plugins, please make sure you review the release instructions before attempting to install. This plugin uses 3rd party js libraries which must be installed as part of the plugin, you must be connected to the internet when you install for the first time.
+The DWC plugin system is still in its infancy and has some quirks around installing and upgrading plugins, please make sure you review the release instructions before attempting to install.   
+
+### This plugin uses 3rd party js libraries which may download as part of the plugin installation, therefore you must be connected to the internet when you install.

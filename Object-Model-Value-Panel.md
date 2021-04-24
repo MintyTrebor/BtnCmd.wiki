@@ -1,0 +1,18 @@
+The Object Model Value panel allows the display of any available value from the machine model.  
+
+![Machine Model Panel](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_Panel_MachineModel.png)
+
+The panel has two required parameters :  
+
+ - Model Value Prefix - Set static text to describe the value in your layout.
+ - Model Path - the full json path of the object model value.  
+ 
+ ![Panel Settings](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_EditMode_Panel_MachineModel.png)
+
+To get the required Model Path use the built in plugin **Object Model Browser**, navigate the model and select the value to display. In the top right of the screen will be the json path required (highlighted in blue in the screen shot below).   
+
+![Object Model Browser](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_EditMode_Panel_ObjectModelBrowser.png)
+
+Copy this value and paste it into the Model Path setting.  
+
+*Note : Not all model values are available all the time.*

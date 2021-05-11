@@ -10,6 +10,7 @@ In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may
 * Alternatve webcam
 * Remote Source (Web service from your LAN)
 * Machine Model Values  
+* User Created Custom Panels  
 
 ![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_MainWindow_EditMode_1.png)  
 

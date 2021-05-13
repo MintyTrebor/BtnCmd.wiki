@@ -5,8 +5,10 @@
 The image above shows the main BtnCmd screen with an example configuration. 
 
 ### Plugin Settings
+Open the settings bar by clicking the cog icon located at the bottom right of the window.  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_BtnCmd_Open%20Settings_Icon.png)
 
-Access to the main plugin settings is via the plugin settings bar in the bottom left of the screen
+Access to the main plugin settings is via the four icons located in the left of the settings bar  
 
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_Plugin_MainButtons.png)
 
@@ -16,10 +18,10 @@ The four buttons are as follows (left to right):
 3. [Event Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Events) (Optional - only shown if Events are enabled)  
 4. [Backup & Restore Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)   
 
-### Edit Mode
+### Edit Mode & Create Mode  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_Edit_And_Create_Settings_Icons.png)  
 
-Edit mode is where configuration changes to the buttons and tabs are made. It can be enabled by clicking the edit mode button  
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_ToggleEditModeButton.png)  
+**Edit mode** is where layouts & configuration changes are made. It can be enabled by clicking the green edit mode button.  
 
 In Edit mode the following additional buttons are available.  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_MainButtons.png)
@@ -46,3 +48,6 @@ The right click pop-up menu buttons are as follows (left to right):
 4. Bring To Front - Move button to top layer
 5. [Edit Button Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) - Edit the actions and parameters of the button.
   
+**Create mode** is where custom panels can be made. Custom Panels can be included within layouts like any normal panel. Create mode can be enabled by clicking the red create mode button.
+
+Create mode has the same feature set as layout mode. Learn how to use create mode here.

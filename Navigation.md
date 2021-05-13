@@ -48,6 +48,6 @@ The right click pop-up menu buttons are as follows (left to right):
 4. Bring To Front - Move button to top layer
 5. [Edit Button Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) - Edit the actions and parameters of the button.
   
-**Create mode** is where custom panels can be made. Custom Panels can be included within layouts like any normal panel. Create mode can be enabled by clicking the red create mode button.
+**[Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)** is where custom panels can be made. Custom Panels can be included within layouts like any normal panel. Create mode can be enabled by clicking the red create mode button.
 
-Create mode has the same feature set as layout mode. Learn how to use create mode here.
+Create mode has the same feature set as layout mode. Learn how to use create mode [here](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode).

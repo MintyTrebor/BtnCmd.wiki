@@ -1,5 +1,7 @@
 The latest version of BtnCmd is available in the [releases](https://github.com/MintyTrebor/BtnCmd/releases) area. Please ensure you choose the correct version corresponding to your DWC version.
 
+**SBC/DSF users must ensure the plugin service is enabled according to the Duet Instructions, before installing this plugin**
+
 ### **New Installs**  
 
  1. Download the latest release for your DWC version from the [releases](https://github.com/MintyTrebor/BtnCmd/releases) area.

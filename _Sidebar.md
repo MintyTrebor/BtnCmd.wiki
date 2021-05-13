@@ -8,6 +8,8 @@
 * [Add/Edit Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Panel)
   - [Object Model Value Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel)  
 
+[Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)
+
 [Events](https://github.com/MintyTrebor/BtnCmd/wiki/Events)  
 * [Add/Edit Event](https://github.com/MintyTrebor/BtnCmd/wiki/Add-or-Edit-Event)  
   

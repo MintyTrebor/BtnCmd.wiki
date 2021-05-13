@@ -7,7 +7,7 @@ The panel has two required parameters :
  - Model Value Prefix - Set static text to describe the value in your layout.
  - Model Path - the full json path of the object model value.  
  
- ![Panel Settings](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.16_BtnCmd_EditMode_Panel_MachineModel.png)
+ ![Panel Settings](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_BtnCmd_Model_Panel_Settings.png)
 
 To get the required Model Path use the built in plugin **Object Model Browser**, navigate the model and select the value to display. In the top right of the screen will be displayed **Selected Node**, which shows the json model path required (highlighted in blue in the screen shot below).   
 

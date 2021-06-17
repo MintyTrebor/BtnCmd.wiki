@@ -1,4 +1,4 @@
-**Create mode** allows the creation of custom re-useable panels, which behave in the same way to normal panels in **layout mode**.  
+**Create mode** allows the creation of custom re-useable panels, which behave in the same way as normal panels in **layout mode**.  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_Custom_Panel_Example.png)  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_Custom_Panel_In_Edit_mode.png)
   

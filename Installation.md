@@ -20,7 +20,7 @@ The DWC plugin system is still in its infancy and has some quirks around install
 
 **Known Installation Issues** : 
 
- - **Missing options in drop down selections** - This is a symptom of a local level issue in the WWW folder (believed to be caused by redundant files left over from previous firmware upgrades). *This is not a BtnCmd plugin issue*. Please see [this](https://forum.duet3d.com/topic/22403/weird-dwc-z-index-dialogue-issue) post on the duet forum for more information. If you choose not to remediate using the suggested fix, BtnCmd has a work-around in the plugin global settings, to disable selections and use radio buttons instead.
+ - **Missing options in drop down selections & Hover text behind buttons & panels** - This is a symptom of a local level issue in the WWW folder (believed to be caused by redundant files left over from previous firmware upgrades). *This is not a BtnCmd plugin issue*. Please see [this](https://forum.duet3d.com/topic/22403/weird-dwc-z-index-dialogue-issue) post on the duet forum for more information. If you choose not to remediate using the suggested fix, BtnCmd has a work-around in the plugin global settings, to disable selections and use radio buttons instead.
  - **Installation Failed** - You see a dialog with "`Installation failed! InvalidOperationException in InstallPlugin: Cannot perform command because the plugin service is not started`". This is because the SBC plugin service is not installed/enabled/working. *This is not a BtnCmd plugin issue*. Please refer to [this](https://forum.duet3d.com/post/219064) post for more information.
 
 ### This plugin uses 3rd party js libraries which may download as part of the plugin installation, therefore you must be connected to the internet when you install.

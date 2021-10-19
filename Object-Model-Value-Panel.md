@@ -7,7 +7,7 @@ The panel has two required parameters :
  - Model Value Prefix - Set static text to describe the value in your layout.
  - Model Path - the full json path of the object model value.  
 
-In addition you can select the text orientation and also the panels background, prefix, and value text colours.
+In addition you can hide the panel boarder, select the text orientation, and set the panels background, prefix, and value text colours.  
  
  ![Panel Settings](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_BtnCmd_Model_Panel_Settings.png)
 

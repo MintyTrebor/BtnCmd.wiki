@@ -1,15 +1,16 @@
-## **Welcome to the BtnCmd wiki.** (Alpha 0.8.19)
+## **Welcome to the BtnCmd wiki.** (Beta 0.9.03)
 
 BtnCmd is a [Duet Web Control](https://duet3d.dozuki.com/c/DuetWebControl) plugin which runs in the browser. BtnCmd enables the addition of configurable buttons to the DWC interface, and allows the status of the duet board to be monitored and triggers configurable events, such as sending messages to telegram.
 
 Please use the Wiki page index to navigate the content and learn how to install and use BtnCmd.  
 
 In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may also choose to display a selection of panels including:  
-* DWC info panels
-* DWC webcam
-* Alternatve webcam
+* Standard DWC information & control panels
+* Standard DWC webcam
+* Alternative webcam
 * Remote Source (Web service from your LAN)
 * Machine Model Values  
+* Text/Label Panel  
 * User Created Custom Panels  
 
 ![BtnCmd Edit Mode](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_MainWindow_EditMode_1.png)  

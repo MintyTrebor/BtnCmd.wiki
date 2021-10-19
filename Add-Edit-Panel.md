@@ -11,8 +11,17 @@ The Available Panels Include:
 * Job Estimates  
 * Speed  
 * Fans  
+* Tools  
+* Extrusion Factors  
+* Extrusion Control  
+* Status  
+* Temperature Chart  
+* Machine Movement  
+* Job Control  
+* Z Babystepping  
 * Remote Source - Embed a website from your LAN*  
 * [Object Model Value](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel) - Display value from the Machine Object Model  
+* Text/Label Panel - Panel to display user defined text.  
 * Custom Panels  
 
 When in edit mode panels will resemble the below image:  

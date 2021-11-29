@@ -50,4 +50,6 @@ The right click pop-up menu buttons are as follows (left to right):
   
 **[Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)** is where custom panels can be made. Custom Panels can be included within layouts like any normal panel. Create mode can be enabled by clicking the red create mode button.
 
-Create mode has the same feature set as layout mode. Learn how to use create mode [here](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode).
+Create mode has the same feature set as layout mode. Learn how to use create mode [here](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode).  
+
+Note : When a job is running BtnCmd will disable certain buttons to avoid disrupting the job.

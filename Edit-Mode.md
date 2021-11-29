@@ -25,5 +25,8 @@ The right click pop-up menu buttons are as follows (left to right):
 2. Delete Button - Deletes Button
 3. Clone button -  Makes a new copy of the current button.  
 4. Bring To Front - Move button to top layer
-5. [Edit Button Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) - Edit the actions and parameters of the button.
+5. [Edit Button Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) - Edit the actions and parameters of the button.  
+  
+General Notes On Layouts:  
+BtnCmd uses absolute pixel positions to locate and fix the size of objects in layouts. This means that opening a layout on a screen with a different resolution to the original will have various impacts on the original positions of the objects -  this is especially true when opening a layout designed on a desktop on a mobile device. Dynamic scaling for different resolutions will not work for BtnCmd layouts.
   

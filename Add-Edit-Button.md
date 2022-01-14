@@ -5,7 +5,8 @@ Buttons can trigger one of 5 types of action on click.
  2. Run a gcode Macro from the default macro folder
  3. Send a simple http request (stateless)
  4. Send an MQTT message* (stateless)  
- 5. Open a URL in a pop-up window
+ 5. Open a URL in a pop-up window  
+ 6. Run a SBCC Command*
 
 The add/edit Button window is detailed below:  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_BTN_SettingsDialog.png)  
@@ -31,7 +32,8 @@ Macro:
 
 http:
 
- - URL: (required) the url for the request. (full url is required), further parameters will be displayed as required.
+ - URL: (required) the url for the request. (full url is required), further parameters will be displayed as required.  
+ - Show Popup window with results  
 
 MQTT*:
 
@@ -42,7 +44,12 @@ Window:
   
  - Pop-Up URL: URL to open in a popup window
  - Window Height
- - Window Width
+ - Window Width  
+  
+SBCC*:  
+  
+ - Select a pre-defined command  
+ - Show Popup window with command results  
  
 
 *(if enabled in [Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings))

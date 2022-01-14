@@ -12,7 +12,7 @@ Access to the main plugin feature settings is via the five icons located in the 
 
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.10.06_BtnCmd_Plugin_MainButtons.jpg)
 
-The four buttons are as follows (left to right):
+The five buttons are as follows (left to right):
 1. Plugin Info
 2. [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)   
 3. [Event Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Events) (Optional - only shown if Events are enabled)  

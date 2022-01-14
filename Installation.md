@@ -13,7 +13,10 @@ The latest version of BtnCmd is available in the [releases](https://github.com/M
 ### **Upgrading BtnCmd to Latest Version**
 
  1. Download the latest release for your DWC version from the [releases](https://github.com/MintyTrebor/BtnCmd/releases) area.
- 2. The release will contain specific instructions for upgrading to the BtnCmd version you download. Please review these instructions carefully. In some cases when the plugin introduces new features your existing configuration data must be reset, the release instructions will inform you when this is necessary.
+ 2. The release will contain specific instructions for upgrading to the BtnCmd version you download. Please review these instructions carefully. In some cases when the plugin introduces new features your existing configuration data must be reset, the release instructions will inform you when this is necessary.  
+  
+### SBCC  
+Please review the instructions [here](https://github.com/MintyTrebor/BtnCmd/tree/main/SBCC)to enable the SBCC service.
 
 ### IMPORTANT
 The DWC plugin system is still in its infancy and has some quirks around installing and upgrading plugins, please make sure you review the release instructions before attempting to install.   

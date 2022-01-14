@@ -16,7 +16,7 @@ The four buttons are as follows (left to right):
 1. Plugin Info
 2. [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)   
 3. [Event Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Events) (Optional - only shown if Events are enabled)  
-4. SBCC Settings (Optional - only shown if SBCC is enabled)    
+4. [SBCC Settings](https://github.com/MintyTrebor/BtnCmd/wiki/SBCC) (Optional - only shown if SBCC is enabled)    
 5. [Backup & Restore Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)   
 
 ### Edit Mode & Create Mode  

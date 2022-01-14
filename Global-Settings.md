@@ -2,7 +2,7 @@
 
 Global settings are where you can change the main configuration options for the plugin.
 
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_Plugin_GlobalSettingsDialog.png)  
+![Global Settings](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.10.06_BtnCmd_Plugin_GlobalSettingsDialog.png)  
 
 ### Show Action Messages in Footer 
 When selected this setting will enable action notifications in the footer of the screen. This is useful for initial configuration and testing to ensure the buttons are doing what is expected.  When a button is clicked the Action message will display relevant information about the action in the footer.  

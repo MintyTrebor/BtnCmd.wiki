@@ -23,7 +23,8 @@ The Available Panels Include:
 * [Object Model Value](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel) - Display value from the Machine Object Model  
 * Text/Label Panel - Panel to display user defined text.  
 * Custom Panels  
-
+* Input Panel - Allow updating of a Global Variable in the UI  
+  
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_EditButtons.png)  
 

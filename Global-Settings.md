@@ -16,10 +16,10 @@ Enable the Duet Status monitoring feature. This tells the plugin to watch the st
 ### Enable Top Panel show/hide button  
 Adds a button in the bottom bar to toggle the top DWC panel on/off. If enabled you may also choose to hide the panel by default.
 
-### % Enable AutoBackup  
+### Enable AutoBackup  
 BtnCmd will save your config to the filename specified on every configuration change made. Its recommended to only enable this option once you have completed your initial setup, to avoid multiple file writes to the SD card. This feature does not alter the behaviour of the standard backup and restore functions. To restore the automated backup use the standard restore function.  
   
-### % Enable SBCC (Only Available if running in DSF (SBC + Control Board) configuration)   
+### Enable SBCC (Only Available if running in DSF (SBC + Control Board) configuration)   
 This enables the SBC Command feature which uses a small python service running on the SBC to execute pre-defined commands from a button click. Please review the readme in the [SBCC Folder](https://github.com/MintyTrebor/BtnCmd/tree/main/SBCC) for more information on how to enable the python service. More information about using the SBCC feature in BtnCmd can be found here.
 
 ### Enable MQTT

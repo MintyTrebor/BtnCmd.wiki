@@ -1,1 +1,26 @@
-wwww
+The Input Panel is designed to allow the updating of global variables. There are three main types:  
+* Boolean - True or false displayed as a toggle switch  
+* String - Text value input - choice between standard text input field or selection list of pre-defined values.  
+* Number - Numeric value input - choice between standard number input field or slider.  
+
+![Input Panels](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/InputPanels.png) ![Selection](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/InputPanelChoose.png)  
+  
+The panels can be configured with a varying combination of settings depending on the parameters selected.  
+The ![More Options](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/InputPanelMoreButton.png)  button will become active when addtional setting are available for the Input Control Type selected.  
+  
+![Slider Panel](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/InputPanelSlider.png)   
+The slider panel can be configured with a value range and the delta steps when moving the slide.  
+  
+![Selection Panel](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/InputPanelSelection.png)  
+Selection Items can be added, deleted or re-ordered by dragging the items to a new position.  
+
+Other options available are:  
+* Prefix and suffix text  
+* Label  
+* True / False Labels  
+* Hover Text  
+* Panel & Text Colour  
+* Panel Boarder toggle  
+* Show clear button on panel  
+* Text Size
+  

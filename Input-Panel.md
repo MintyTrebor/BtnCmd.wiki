@@ -22,5 +22,5 @@ Other options available are:
 * Panel & Text Colour  
 * Panel Boarder toggle  
 * Show clear button on panel  
-* Text Size
-  
+* Text Size  
+* Global Variable Name - The name of the global variable to write the value on change to. The variable must already be configured in DWC/RRF before the value can be set by the input panel.

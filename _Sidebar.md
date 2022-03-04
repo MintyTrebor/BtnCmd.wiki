@@ -7,6 +7,7 @@
 * [Add/Edit Button](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) 
 * [Add/Edit Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Panel)
   - [Object Model Value Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel)  
+  - [Input Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Input-Panel)  
 
 [Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)  
   

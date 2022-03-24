@@ -11,7 +11,7 @@
 
 [Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)  
   
-[SBCC](https://github.com/MintyTrebor/BtnCmd/wiki/SBCC)
+[SBCC](https://github.com/MintyTrebor/BtnCmd/wiki/SBCC---Not-Yet-Released)
 
 [Events](https://github.com/MintyTrebor/BtnCmd/wiki/Events)  
 * [Add/Edit Event](https://github.com/MintyTrebor/BtnCmd/wiki/Add-or-Edit-Event)  

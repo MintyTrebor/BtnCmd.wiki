@@ -24,6 +24,7 @@ The Available Panels Include:
 * Text/Label Panel - Panel to display user defined text.  
 * Custom Panels  
 * [Input Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Input-Panel) - Allow updating of a Global Variable in the UI  
+* Console Panel  
   
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_EditButtons.png)  

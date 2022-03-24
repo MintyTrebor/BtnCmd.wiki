@@ -22,7 +22,7 @@ The custom buttons can be configured to trigger one of five types of actions:
 * Send a simple HTTP get/post command
 * Send a MQTT Message  
 * Open a URL in a pop-up window  
-* Run a SBC command (If SBCC is enabled)
+* Run a SBC command (If SBCC is enabled) - _Future functionality - Not Yet Released_
 
 BtnCmd also offers the ability to monitor the status of the Duet Board and trigger an event when the status matches the event parameters. An event can perform the following actions:  
 * Send a Telegram Message (via a telegram bot) useful to get alerted to a status change via your smartphone.

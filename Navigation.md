@@ -8,16 +8,14 @@ The image above shows the main BtnCmd screen with an example configuration.
 Open the settings bar by clicking the cog icon located at the bottom right of the window.  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_BtnCmd_Open%20Settings_Icon.png)
 
-Access to the main plugin feature settings is via the five icons located in the left of the settings bar  
+Access to the main plugin feature settings is via the three icons located in the left of the settings bar  
 
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.10.06_BtnCmd_Plugin_MainButtons.jpg)
 
-The five buttons are as follows (left to right):
+The three buttons are as follows (left to right):
 1. Plugin Info
-2. [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)   
-3. [Event Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Events) (Optional - only shown if Events are enabled)  
-4. [SBCC Settings](https://github.com/MintyTrebor/BtnCmd/wiki/SBCC) (Optional - only shown if SBCC is enabled)    
-5. [Backup & Restore Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)   
+2. [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)     
+3. [Backup & Restore Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)   
 
 ### Edit Mode & Create Mode  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.18_BtnCmd_Edit_And_Create_Settings_Icons.png)  

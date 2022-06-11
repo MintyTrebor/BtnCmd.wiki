@@ -11,9 +11,6 @@
 
 [Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)  
   
-[Events](https://github.com/MintyTrebor/BtnCmd/wiki/Events)  
-* [Add/Edit Event](https://github.com/MintyTrebor/BtnCmd/wiki/Add-or-Edit-Event)  
-  
 **Settings**
 * [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)
 * [Backup & Restore](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)  

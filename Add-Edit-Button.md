@@ -6,7 +6,7 @@ Buttons can trigger one of 5 types of action on click.
  3. Send a simple http request (stateless)
  4. Send an MQTT message* (stateless)  
  5. Open a URL in a pop-up window  
- 6. Run a SBCC Command*
+
 
 The add/edit Button window is detailed below:  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_BTN_SettingsDialog.png)  
@@ -46,12 +46,4 @@ Window:
  - Window Height
  - Window Width  
   
-SBCC*:  
-  
- - Select a pre-defined command  
- - Show Popup window with command results  
- 
-
-*(if enabled in [Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings))
-
  

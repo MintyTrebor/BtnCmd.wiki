@@ -17,4 +17,4 @@ To get the required Model Path use the built in plugin **Object Model Browser**,
 
 Copy the Selected Node path text and paste it into the Model Path setting.  
 
-*Note : Not all model values are available all the time. If you input a bad path or the path is not currently found in the model you will see ### instead of the value.*
+*Note : Not all model values are available all the time. If you input a bad path or the path is not currently found in the model you will see ### instead of the value. Model paths that follow a format of xxxxxx[#].xxxxxx eg heat.heaters[0].current, may have to be altered to xxxxxx.#.xxxxxx eg heat.heaters.0.current to display correctly*

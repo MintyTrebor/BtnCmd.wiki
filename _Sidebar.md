@@ -14,6 +14,3 @@
 **Settings**
 * [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)
 * [Backup & Restore](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)  
-
-**Help & FAQ's**  
-* [Setup a Telegram Bot](https://github.com/MintyTrebor/BtnCmd/wiki/Telegram-Bot-Setup-Help)  

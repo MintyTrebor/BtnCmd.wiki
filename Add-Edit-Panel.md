@@ -25,13 +25,17 @@ The Available Panels Include:
 * Custom Panels  
 * [Input Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Input-Panel) - Allow updating of a Global Variable in the UI  
 * Console Panel  
+* CNC Info Panel**  
+* CNC Movement Panel**  
+* CNC Spindle Speed Panel**    
   
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_EditButtons.png)  
 
 The overlaid buttons can used be used to move, resize, bring to the front, delete or edit the panel as required.  
 
-*Only local http sources can be shown in the Remote Source panel, this is a security restriction imposed by the browser. You may have to enable 3rd party cookies for some sources to work.
+*Only local http sources can be shown in the Remote Source panel, this is a security restriction imposed by the browser. You may have to enable 3rd party cookies for some sources to work.  
+** Only Available when operating in CNC or Laser Mode  
 
 ## Note:  
 Many of these panels have minimum and maximum dimensions which cannot be changed when resizing - these limits will become obvious when a resizing action crosses a fixed boundary.

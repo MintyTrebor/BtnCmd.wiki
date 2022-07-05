@@ -1,5 +1,5 @@
 Edit mode is where configuration changes to the buttons and tabs are made. It can be enabled by clicking the edit mode button  
-![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_ToggleEditModeButton.png)  
+![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/editModeButton.png)  
 
 In Edit mode the following additional buttons are available.  
 ![enter image description here](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_MainButtons.png)

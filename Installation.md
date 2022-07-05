@@ -5,15 +5,15 @@ The latest version of BtnCmd is available in the [releases](https://github.com/M
 ### **New Installs**  
 
  1. Download the latest release for your DWC version from the [releases](https://github.com/MintyTrebor/BtnCmd/releases) area.
- 2. Upload the BtnCmd_DWC##_V##.zip to DWC via the Files => System screen.  
+ 2. Upload the BtnCmd_DWC##_V##.zip to DWC via the Settings => Plugins => External Plugins screen.  
  3. Confirm the installation, and follow the steps on-screen.  
- 4. Navigate to Settings => Machine-Specific Tab and select Plugins tab.
- 5. Start BtnCmd Plugin.
+ 4. Start BtnCmd Plugin.
 
 ### **Upgrading BtnCmd to Latest Version**
 
  1. Download the latest release for your DWC version from the [releases](https://github.com/MintyTrebor/BtnCmd/releases) area.
  2. The release will contain specific instructions for upgrading to the BtnCmd version you download. Please review these instructions carefully. In some cases when the plugin introduces new features your existing configuration data must be reset, the release instructions will inform you when this is necessary.  
+ 3. Generally it is always a good idea to stop BtnCmd and refresh/reload DWC before uploading the new version of BtnCmd.  
   
 ### IMPORTANT
 The DWC plugin system is still in its infancy and has some quirks around installing and upgrading plugins, please make sure you review the release instructions before attempting to install.   

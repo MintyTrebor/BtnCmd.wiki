@@ -46,4 +46,4 @@ Window:
  - Window Height
  - Window Width  
   
- 
+ Please see [Using Object Model Values](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Values), if you wish to inlcude data from the object model with HTTP or MQTT buttons.  

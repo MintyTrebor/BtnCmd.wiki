@@ -33,6 +33,7 @@ Macro:
 http:
 
  - URL: (required) the url for the request. (full url is required), further parameters will be displayed as required.  
+   - Post Data: Data to send with Post. Must be in JSON format (eg: `{"keyname": "string"}` or `{"keyname": number}` or `{"keyname": boolean}`  
  - Show Popup window with results  
 
 MQTT*:

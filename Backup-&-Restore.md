@@ -15,4 +15,4 @@ Button Actions (Left to Right):
 **Hide Backup & Restore Settings:** Closes the Backup & Restore settings in the footer.  
 
 # Important
-### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history all of your settings and layouts will be lost. You should use the Backup Config feature to avoid any loss of your configuration options.
+### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history all of your settings and layouts will be lost. You should use the Backup feature to avoid any loss of your configuration options.

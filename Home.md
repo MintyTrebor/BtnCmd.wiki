@@ -23,3 +23,6 @@ The custom buttons can be configured to trigger one of five types of actions:
 * Send a simple HTTP get/post command
 * Send a MQTT Message  
 * Open a URL in a pop-up window  
+  
+# Important
+### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history, all of your settings and layouts will be lost. You should use the [Backup](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore) feature to avoid any loss of your configuration options.

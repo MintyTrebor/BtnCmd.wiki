@@ -15,3 +15,4 @@
 **Settings**
 * [Plugin Global Settings](https://github.com/MintyTrebor/BtnCmd/wiki/Global-Settings)
 * [Backup & Restore](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore)  
+* [Auto Restore](https://github.com/MintyTrebor/BtnCmd/wiki/Auto-Restore)

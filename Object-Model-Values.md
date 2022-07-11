@@ -15,8 +15,10 @@ In the Post Data field of the HTTP Post Button settings - enter:
 `{"state": "#omv[state.status]"}`  
 When the button is clicked, BtnCmd will replace `#omv[state.status]` with the current value of `state.status`, so assuming the printer is idle then data that gets sent via HTTP will read:  
 `{"state": "idle"}`  
+**Note:** HTTP Post data must be in JSON format. A warning will appear if your post data does not follow the JSON formatting requirements.  
   
-Any value from the object model can be included, and more than one value can be included by repeating the #omv[xxxxx.xxxx] syntax.  
+  
+### Any value from the object model can be included, and more than one value can be included by repeating the #omv[xxxxx.xxxx] syntax.  
   
 *Note : Not all model values are available all the time. If you input a bad path or the path is not currently found in the model you will see ### instead of the value. Model paths that follow a format of xxxxxx[#].xxxxxx eg heat.heaters[0].current, may have to be altered to xxxxxx.#.xxxxxx eg heat.heaters.0.current to work correctly*
 

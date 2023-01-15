@@ -28,6 +28,7 @@ The Available Panels Include:
 * CNC Info Panel**  
 * CNC Movement Panel**  
 * CNC Spindle Speed Panel**    
+* [Custom Chart](https://github.com/MintyTrebor/BtnCmd/wiki/Custom-Chart)  
   
 When in edit mode panels will resemble the below image:  
 ![](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/v0.8.13_BtnCmd_EditMode_Panel_EditButtons.png)  

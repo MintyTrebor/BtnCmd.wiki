@@ -26,4 +26,6 @@ The custom buttons can be configured to trigger one of five types of actions:
 * Open a URL in a pop-up window  
   
 # Important
-### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history, all of your settings and layouts will be lost. You should use the [Backup](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore) feature to avoid any loss of your configuration options.
+### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history, all of your settings and layouts will be lost. You should use the [Backup](https://github.com/MintyTrebor/BtnCmd/wiki/Backup-&-Restore) feature to avoid any loss of your configuration options.  
+### Layouts created on one device will often display incorrectly on different devices with different resolutions.  To transfer layouts across devices you must use the backup & restore features, as BtnCmd config data is normally stored in the local browser cache.
+### 

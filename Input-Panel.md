@@ -15,7 +15,7 @@ The slider panel can be configured with a value range and the delta steps when m
 Selection Items can be added, deleted or re-ordered by dragging the items to a new position.  
 
 Other options available are:  
-* Link to OM - Link to any value in the OM - NOTE: OM Value is not changed when user inputs new value
+* Link to OM - Link to any key/value in the OM - NOTE: OM Value is not changed when user inputs new value
 * Prefix and suffix text  
 * Label  
 * True / False Labels  

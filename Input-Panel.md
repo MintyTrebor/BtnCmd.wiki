@@ -25,4 +25,5 @@ Other options available are:
 * Show clear button on panel  
 * Text Size  
 * Global Variable Name - The name of the global variable to write the value on change to. The variable must already be configured in DWC/RRF before the value can be set by the input panel.  
-* Post Change GCode Command - Run a command after the initial update to the OM value.
+* Post Change GCode Command - Run a command after the initial update to the OM value.  
+* Icon / Icon Size / Icon Colour

@@ -1,4 +1,4 @@
-## **Welcome to the BtnCmd wiki.** (01.01.02)
+## **Welcome to the BtnCmd wiki.** (01.01.07)
 
 BtnCmd is a [Duet Web Control](https://duet3d.dozuki.com/c/DuetWebControl) plugin which runs in the browser. BtnCmd enables the addition of configurable buttons to the DWC interface.
 

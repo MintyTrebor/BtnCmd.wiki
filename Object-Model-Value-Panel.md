@@ -8,7 +8,7 @@ The panel has three parameters :
  - Model Path - the full json path of the object model value.  
  - OM Value Expression - Perform basic math functions on the OM value. Uses the Mathjs library to perform calculations. Use **##VALUE##** to use the OM Value in the calculation.
 
-In addition you can hide the panel boarder, select the text orientation, and set the panels background, prefix, and value text colours.  
+In addition you can hide the panel boarder, select the text orientation, set the panels background colour, prefix, set value text colours, and set an Icon / Icon Size / Icon Colour.  
 
 To get the required Model Path use the Lookup Object Model button, or the object model browser plugin.  
 

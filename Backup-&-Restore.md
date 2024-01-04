@@ -16,4 +16,4 @@ Button Actions (Bottom to Top):
 **Import:** Opens the Import window, where you can choose to import layouts and custom panels from a json file.
 
 # Important
-### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history all of your settings and layouts will be lost. You should use the Backup feature to avoid any loss of your configuration options.
+### By default BtnCmd saves its settings in the browsers local cache, this means if you clear your cache or history, or the url of DWC changes, all of your settings and layouts will be lost. You should use the Backup feature to avoid any loss of your configuration options.

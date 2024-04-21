@@ -7,6 +7,7 @@
 * [Add/Edit Button](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Button) 
   - [Using Object Model Values](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Values)
 * [Add/Edit Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Add-Edit-Panel)
+  - [Alt WebCam Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Alt-WebCam-Panel)
   - [Object Model Value Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel)  
   - [Input Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Input-Panel)  
   - [Custom Chart](https://github.com/MintyTrebor/BtnCmd/wiki/Custom-Chart)  

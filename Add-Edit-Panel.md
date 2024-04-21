@@ -1,4 +1,4 @@
-Panels are a selection of pre-existing DWC information web panels, which can be placed in your tab layout.  
+Panels are a selection of custom & pre-existing DWC information web panels, which can be placed in your tab layout.  
 
 Add a panel by clicking the add panel button in edit mode. 
 

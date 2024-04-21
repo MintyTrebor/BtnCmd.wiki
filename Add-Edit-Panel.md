@@ -9,6 +9,7 @@ The Available Panels Include:
 * Layer Chart  
 * Collected Data  
 * Job Estimates  
+* Job Progress Bar  
 * Speed  
 * Fans  
 * Tools  

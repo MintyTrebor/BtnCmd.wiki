@@ -4,7 +4,7 @@ Add a panel by clicking the add panel button in edit mode.
 
 The Available Panels Include:  
 * DWC Webcam - The standard DWC webcam configured in DWC General Settings.
-* Alternative Webcam - The same panel as the standard DWC webcam except you can define all the parameters separately.  
+* [Alt WebCam](https://github.com/MintyTrebor/BtnCmd/wiki/Alt-WebCam-Panel) - The same panel as the standard DWC webcam except you can define all the parameters separately, plus has Nozzle Alignement, and webCam config page features.  
 * Job Info  
 * Layer Chart  
 * Collected Data  

@@ -11,6 +11,7 @@
   - [Object Model Value Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel)  
   - [Input Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Input-Panel)  
   - [Custom Chart](https://github.com/MintyTrebor/BtnCmd/wiki/Custom-Chart)  
+  - [Icon/Image/Text/Blank Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Custom-Images)  
 
 [Create Mode](https://github.com/MintyTrebor/BtnCmd/wiki/Create-Mode)  
   

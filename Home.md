@@ -11,7 +11,7 @@ In BtnCmd you can create Tabs, with custom buttons in a freeform layout. You may
 * Alternative webcam
 * Remote Source (eg. A web service from your LAN)
 * Object Model Values  
-* Text/Label Panel  
+* Icon/Image/Text/Label Panel  
 * User Created Custom Panels  
 * Global Variable Input Panels (Change/update the value of global variables)  
 * Custom Charts (Create your own charts from the Object Model)  

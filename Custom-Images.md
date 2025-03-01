@@ -11,4 +11,4 @@ If you add text to the panel it will overlay the image.
 The image will scale to the size of the panel.  
   
   
-## NOTE: Keep Image file sizes as small as possible. The image is directly loaded to the browser and is not optimised, so the smaller the better. Using multiple images will also and latency while the images are fetched from the SD card. 
+## NOTE: Keep Image file sizes as small as possible. The image is directly loaded to the browser and is not optimised, so the smaller the better. Using multiple images will also add latency while the images are fetched from the SD card. 

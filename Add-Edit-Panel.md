@@ -22,7 +22,7 @@ The Available Panels Include:
 * Z Babystepping  
 * Remote Source - Embed a website from your LAN*  
 * [Object Model Value](https://github.com/MintyTrebor/BtnCmd/wiki/Object-Model-Value-Panel) - Display value from the Machine Object Model  
-* Text/Label Panel - Panel to display user defined text.  
+* [Icon/Image/Text/Blank Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Custom-Images) - Panel to display user defined text.
 * Custom Panels  
 * [Input Panel](https://github.com/MintyTrebor/BtnCmd/wiki/Input-Panel) - Allow updating of a Global Variable in the UI  
 * Console Panel  

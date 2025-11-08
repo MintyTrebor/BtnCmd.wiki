@@ -13,6 +13,20 @@ The slider panel can be configured with a value range and the delta steps when m
   
 ![Selection Panel](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/InputPanelSelection.png)  
 Selection Items can be added, deleted or re-ordered by dragging the items to a new position.  
+  
+Selection items can also be generated from the Filaments DB in DWC, or from a JSON file in the system folder.  
+![Selection Panel](https://github.com/MintyTrebor/BtnCmd/blob/main/wikires/Input_Select_File.png)  
+  
+When using the JSON file option the contents of the file must follow the example structure below:  
+  
+`{
+    "listValues": [
+        "Filament One",
+        "Filament Two",
+        "Filament Three"
+    ]
+}`
+  
 
 Other options available are:  
 * Link to OM - Link to any key/value in the OM - NOTE: Linked OM Key/Value is not changed when user inputs new value.
